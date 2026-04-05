@@ -1,0 +1,10 @@
+Salario;3800.0;receita;Trabalho
+Faculdade;900.0;despesa;Educacao
+Aluguel;900.0;despesa;Moradia
+Mercado;1200.0;despesa;Alimentacao
+Lazer;400.0;despesa;Diversão
+Salario;3950.0;receita;Trabalho
+Faculdade;850.0;despesa;Educacao
+Alguel;980.0;despesa;Moradia
+Mercado;1200.0;despesa;Alimentacao
+Festas e delivery;350.0;despesa;Lazer
